@@ -24,7 +24,7 @@ const CreateTask = () => {
       active: false,
       newTask: true,
       failed: false,
-      completed: fal  se,
+      completed: false,
     });
 
     const data = userData;
